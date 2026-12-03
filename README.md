@@ -1,28 +1,61 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=28&pause=1000&color=61F7C3&background=29FF1F00&width=690&height=52&lines=Hi%2C+I'm+Lalit+Jakhar+-+Crafting+Dynamic+Frontend+Experiences+%F0%9F%9A%80" alt="Typing SVG" /></a>
-<h2 align="left">🎨 Passionate Frontend Developer | Turning Ideas into Interactive Realities 🌟</h2>
+<div align="center">
 
-🌱 **Currently Exploring**
-- Web Development
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=24&pause=1000&color=61F7C3&center=true&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B+I'm+Lalit+Jakhar;Frontend+Developer+%7C+React+%26+Next.js;Crafting+fast%2C+responsive+and+beautiful+web+UIs" alt="Typing animation: Lalit Jakhar, Frontend Developer" /></a>
 
-💬 **Ask Me About**
-- HTML, CSS, JavaScript, ReactJS, Next.js, Tailwind CSS, Bootstrap, Material UI
+### Frontend Developer · Jaipur, India
 
-📫 **How to Reach Me**
-- Email: lalit25jakhar@gmail.com
+[![Portfolio](https://img.shields.io/badge/Portfolio-lalit--jakhar.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://lalit-jakhar.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-lalitjakhar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lalitjakhar/)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lalit25jakhar@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-lalitjakhar__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lalitjakhar_)
 
-<h3 align="left">Languages and Tools:</h3>
-<table> <tr> <td align="center" width="96"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="48" height="48"/> <br>HTML5 </td> <td align="center" width="96"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="48" height="48"/> <br>CSS3 </td> <td align="center" width="96"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48"/> <br>JavaScript </td> <td align="center" width="96"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="48" height="48"/> <br>React </td> <td align="center" width="96"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48"/> <br>Tailwind CSS </td> </tr> <tr> <td align="center" width="96"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="48" height="48"/> <br>Bootstrap </td> <td align="center" width="96"> <img src="https://cdn.worldvectorlogo.com/logos/material-ui-1.svg" alt="Material UI" width="48" height="48"/> <br>Material UI </td> <td align="center" width="96"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg" alt="Next.js" width="48" height="48"/> <br>Next.js </td> </tr> </table>
+</div>
 
-<p align="left"> 
-<img src="https://komarev.com/ghpvc/?username=lalitjakhar&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" width="150" height="30" />
+---
 
-<img src="https://github-profile-trophy.vercel.app/?username=lalitjakhar&theme=gruvbox&no-frame=false&no-bg=false&margin-w=4" alt="Trophies" /> </p> <p align="left"> <img src="https://github-readme-stats.vercel.app/api?username=lalitjakhar&show_icons=true&theme=radical" alt="GitHub Stats" /> </p> <p align="left"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=lalitjakhar&theme=radical" alt="Streak Stats" /> </p> <p align="left"> <img src="https://github-readme-stats.vercel.app/api/top-langs?username=lalitjakhar&show_icons=true&locale=en&layout=compact&theme=radical" alt="Top Languages" /> </p>
+## About me
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=lalitjakhar&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I build modern, responsive websites and web apps with a focus on clean code, accessibility and smooth interactions. I enjoy turning designs into fast, pixel-accurate interfaces and shipping them to production.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left"> <a href="https://linkedin.com/in/lalitjakhar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" width="50" /></a> <a href="https://instagram.com/lalitjakhar_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="40" width="50" /></a> </p>
+- 🌱 **Currently exploring:** Next.js, Tailwind CSS and modern UI patterns
+- 💬 **Ask me about:** HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Bootstrap, Material UI
+- 📫 **Reach me:** lalit25jakhar@gmail.com
 
-<h3 align="left">Support:</h3>
-<p align="left"><a href="https://buymeacoffee.com/lalitjakhar"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://buymeacoffee.com/lalitjakhar" /></a></p>
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,ts,git,github,vercel,figma&theme=dark" alt="Tech stack icons" />
+</p>
+
+## Featured projects
+
+| Project | What it is | Live |
+| --- | --- | --- |
+| [sign-up-page](https://github.com/lalitjakhar/sign-up-page) | Sign-in and sign-up page with 10 design templates and a navigation hub | [Demo](https://lalitjakhar.github.io/sign-up-page/) |
+| [lalit-jakhar-portfolio](https://github.com/lalitjakhar/lalit-jakhar-portfolio) | Personal portfolio website | [Demo](https://lalitjakhar.github.io/lalit-jakhar-portfolio/) |
+| [food-recipe-blog](https://github.com/lalitjakhar/food-recipe-blog) | Recipe blog with a responsive layout | [Demo](https://food-recipe-blog-lime.vercel.app) |
+| [image-carousel](https://github.com/lalitjakhar/image-carousel) | Image slider built with plain HTML, CSS and JavaScript | [Demo](https://lalitjakhar.github.io/image-carousel/) |
+| [image-3d-carousel-html-css](https://github.com/lalitjakhar/image-3d-carousel-html-css) | 3D image carousel using only HTML and CSS | [Demo](https://lalitjakhar.github.io/image-3d-carousel-html-css/) |
+| [animated-login-page](https://github.com/lalitjakhar/animated-login-page) | Animated login page design | [Demo](https://lalitjakhar.github.io/animated-login-page/) |
+| [love-card](https://github.com/lalitjakhar/love-card) | Interactive greeting card | [Demo](https://lalitjakhar.github.io/love-card/) |
+
+## GitHub at a glance
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=lalitjakhar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lalitjakhar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=lalitjakhar&theme=tokyonight&no-frame=true&column=7" alt="GitHub trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lalitjakhar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+## Let's build something
+
+Reach out to discuss a project or collaboration. Email is the fastest way to reach me, or connect on LinkedIn.
+
+[![Buy me a coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/lalitjakhar)
