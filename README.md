@@ -1,89 +1,115 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=24&pause=1000&color=61F7C3&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B+I'm+Lalit+Jakhar;Frontend+Engineer+%7C+React.js+%26+Next.js;Building+fast%2C+accessible+and+beautiful+web+experiences" alt="Typing animation: Lalit Jakhar, Frontend Engineer" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=24&pause=1000&color=61F7C3&center=true&vCenter=true&width=820&lines=Hi+%F0%9F%91%8B+I'm+Lalit+Jakhar;Frontend+Engineer+%7C+React+%26+Next.js;Building+fast%2C+accessible+and+beautiful+web+experiences" alt="Typing animation: Lalit Jakhar, Frontend Engineer" /></a>
 
-### Frontend Engineer · Jaipur, Rajasthan, India
+### Frontend Engineer · React.js · Next.js · TypeScript
+📍 Jaipur, Rajasthan, India
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-lalit--jakhar.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://lalit-jakhar.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-lalitjakhar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lalitjakhar/)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lalit25jakhar@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-lalitjakhar__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lalitjakhar_)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://lalit-jakhar.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lalitjakhar/)
+[![Email](https://img.shields.io/badge/Email-Let's%20talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lalit25jakhar@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lalitjakhar_)
 
 </div>
 
 ---
 
-## About
+## 👋 About
 
-Frontend Engineer focused on fast, scalable and user-centric web applications. I work mainly with **React.js, Next.js and TypeScript**, and I care about clean component architecture, accessibility, performance (Core Web Vitals) and interfaces people enjoy using.
+Frontend Engineer with 2+ years of professional experience building **fast, accessible and scalable web applications**. I turn designs into production-ready interfaces with clean component architecture, strong performance and interactions people enjoy using.
 
-- 🏢 **Current role:** Frontend Developer at [Kroolo](https://kroolo.com/)
-- 🔭 **Also work with:** [Zyneto Global Technologies](https://zyneto.com/), building corporate and business websites
-- 🌱 **Currently exploring:** Server Components, rendering strategies and design systems
-- 💬 **Ask me about:** React, Next.js, TypeScript, Tailwind CSS, Material UI, Bootstrap, web performance
-- 📫 **Reach me:** lalit25jakhar@gmail.com
+| | |
+|---|---|
+| 🎯 **Focus** | React.js · Next.js · TypeScript · Design systems |
+| ⚡ **Strengths** | Responsive UI · Core Web Vitals · Accessibility · SEO |
+| 🌱 **Now exploring** | Server Components, rendering strategies, design tokens |
+| 📫 **Reach me** | lalit25jakhar@gmail.com · [LinkedIn](https://www.linkedin.com/in/lalitjakhar/) |
 
-## Tech stack
+## 🏆 Featured work
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap,figma,git,github,vercel&theme=dark" alt="Tech stack icons" />
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⭐ Zyneto: AI Engineering & Digital Solutions</h3>
+      Corporate website showcasing AI engineering, software development and digital services. Built service and portfolio pages with Next.js, TypeScript, Tailwind CSS and an SEO-focused structure.<br/><br/>
+      <a href="https://zyneto.com/"><img src="https://img.shields.io/badge/Live-zyneto.com-1f7a6d?style=flat-square" alt="Live zyneto.com" /></a>
+      <img src="https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js" />
+      <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>Kroolo: AI-Powered WorkOS</h3>
+      Corporate website for an AI productivity platform. Responsive layouts, SEO audits and on-page improvements, with a focus on performance and clarity.<br/><br/>
+      <a href="https://kroolo.com/"><img src="https://img.shields.io/badge/Live-kroolo.com-111827?style=flat-square" alt="Live kroolo.com" /></a>
+      <img src="https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js" />
+      <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>NDC Oman: Corporate Website</h3>
+      Corporate site presenting product categories, partner brands and company information through structured, accessible page layouts.<br/><br/>
+      <a href="https://ndcmuscat.com/en"><img src="https://img.shields.io/badge/Live-ndcmuscat.com-0ea5e9?style=flat-square" alt="Live ndcmuscat.com" /></a>
+      <img src="https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js" />
+      <img src="https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>Cheelgadi: Restaurant & Hospitality Website</h3>
+      Responsive website for a Jaipur restaurant, hotel and banquet venue. Designed for quick discovery of services and essential business information on any device.<br/><br/>
+      <a href="https://cheelgadi.com/"><img src="https://img.shields.io/badge/Live-cheelgadi.com-b45309?style=flat-square" alt="Live cheelgadi.com" /></a>
+      <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+      <img src="https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js" />
+    </td>
+  </tr>
+</table>
+
+## 🧰 Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap,figma,git,github,vercel,vscode&theme=dark" alt="Tech stack icons" />
 </p>
 
-- **Frameworks & libraries:** React.js, Next.js, Material UI, Bootstrap
-- **Languages:** TypeScript, JavaScript, HTML5, CSS3
-- **Styling:** Tailwind CSS, responsive and accessible UI implementation
-- **Practices:** component-driven architecture, performance optimization, SEO audits, cross-browser testing, code review
-- **Tools:** Git, GitHub, Vercel, Figma
+| Area | Technologies |
+| --- | --- |
+| **Frontend** | React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3 |
+| **UI** | Tailwind CSS, Material UI, Bootstrap, responsive & accessible design |
+| **Engineering** | Component architecture, design systems, performance (Core Web Vitals), SEO |
+| **Tooling** | Git, GitHub, Vercel, Figma, code review |
 
-## Experience
+## 💼 Experience
 
-**Frontend Developer · Kroolo** · Nov 2024 – Present · Jaipur (on-site)
-Building AI-powered productivity web experiences with Next.js, TypeScript and Tailwind CSS. Focus on responsive interfaces, performance, accessibility and SEO.
+- **Frontend Engineer**: Kroolo · *Nov 2024 – Present*
+- **Frontend Engineer**: Zyneto Global Technologies · *Feb 2024 – Present*
+- **BCA, Computer Science**: Maharishi Arvind Institute of Science & Management, Jaipur · *2022 – 2025*
 
-**Frontend Developer · Zyneto Global Technologies** · Feb 2024 – Present · Jaipur (on-site)
-Developing responsive web apps with React.js and Next.js, implementing Figma designs, and supporting SEO audits and website optimization. Also mentor junior developers through code reviews.
+## 🧪 Open-source & practice projects
 
-**BCA, Computer Science** · Maharishi Arvind Institute of Science & Management, Jaipur · 2022 – 2025
-
-## Selected work
-
-| Project | What I built | Live |
+| Project | Description | Demo |
 | --- | --- | --- |
-| **Kroolo** | Corporate website for an AI-powered WorkOS platform | [kroolo.com](https://kroolo.com/) |
-| **Zyneto** | Corporate website and service pages | [zyneto.com](https://zyneto.com/) |
-| **NDC Oman** | Corporate website and product and partner brand pages | [ndcmuscat.com](https://ndcmuscat.com/en) |
-| **Cheelgadi** | Restaurant, hotel and banquet-hall website, Jaipur | [cheelgadi.com](https://cheelgadi.com/) |
-| **Sign-up page** | 10 sign-in and sign-up templates with a navigation hub | [Demo](https://lalitjakhar.github.io/sign-up-page/) |
-| **Portfolio** | Personal portfolio website | [Demo](https://lalitjakhar.github.io/lalit-jakhar-portfolio/) |
-| **Food recipe blog** | Responsive recipe blog | [Demo](https://food-recipe-blog-lime.vercel.app) |
-
-## Open-source and practice projects
-
-| Repository | Description | Demo |
-| --- | --- | --- |
-| [sign-up-page](https://github.com/lalitjakhar/sign-up-page) | Sign-in and sign-up page templates | [Live](https://lalitjakhar.github.io/sign-up-page/) |
+| [sign-up-page](https://github.com/lalitjakhar/sign-up-page) | Sign-in & sign-up page with 10 design templates and a navigation hub | [Live](https://lalitjakhar.github.io/sign-up-page/) |
+| [lalit-jakhar-portfolio](https://github.com/lalitjakhar/lalit-jakhar-portfolio) | Personal portfolio website | [Live](https://lalitjakhar.github.io/lalit-jakhar-portfolio/) |
+| [food-recipe-blog](https://github.com/lalitjakhar/food-recipe-blog) | Responsive recipe blog | [Live](https://food-recipe-blog-lime.vercel.app) |
 | [image-carousel](https://github.com/lalitjakhar/image-carousel) | Image slider in HTML, CSS and JavaScript | [Live](https://lalitjakhar.github.io/image-carousel/) |
 | [image-3d-carousel-html-css](https://github.com/lalitjakhar/image-3d-carousel-html-css) | 3D image carousel with HTML and CSS | [Live](https://lalitjakhar.github.io/image-3d-carousel-html-css/) |
 | [animated-login-page](https://github.com/lalitjakhar/animated-login-page) | Animated sign-in page design | [Live](https://lalitjakhar.github.io/animated-login-page/) |
-| [love-card](https://github.com/lalitjakhar/love-card) | Interactive greeting card | [Live](https://lalitjakhar.github.io/love-card/) |
 
-## GitHub at a glance
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=lalitjakhar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lalitjakhar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+## 📊 GitHub at a glance
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lalitjakhar&theme=tokyonight&no-frame=true&column=7" alt="GitHub trophies" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lalitjakhar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lalitjakhar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=lalitjakhar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-## Let's connect
+## 📬 Let's build something
 
-Reach out to discuss a project, a frontend role or collaboration. Email is the fastest way to reach me, or connect on LinkedIn.
+Open to frontend engineering roles, freelance projects and collaboration. Email is the quickest way to reach me.
 
-[![Buy me a coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/lalitjakhar)
+<p align="left">
+  <a href="mailto:lalit25jakhar@gmail.com"><img src="https://img.shields.io/badge/Email-lalit25jakhar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/lalitjakhar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://buymeacoffee.com/lalitjakhar"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+</p>
