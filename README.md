@@ -61,6 +61,15 @@ Frontend Engineer with 2+ years of professional experience building **fast, acce
       <img src="https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js" />
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Lit HRMS: Smart Attendance & Leave Management</h3>
+      Full-stack HR platform for attendance tracking, leave management and employee workflows, with a responsive dashboard and role-based views.<br/><br/>
+      <a href="https://lit-hrms.vercel.app/"><img src="https://img.shields.io/badge/Live-lit--hrms.vercel.app-7c3aed?style=flat-square" alt="Live lit-hrms.vercel.app" /></a>
+      <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js" />
+    </td>
+  </tr>
 </table>
 
 ## 🧰 Skills
